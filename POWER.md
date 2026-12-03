@@ -1,82 +1,60 @@
-# Code-SDR V2 — Power Estimation
+# Code-SDR V2 power and thermal screening
 
-**These are datasheet-typical estimates, not measurements.** Nothing here has been
-on a bench; there is no fabricated board. Every figure must be replaced by a
-first-article measurement before the design is called validated. Rails and refs
-are from `HARDWARE.md` section 9.
+**No validated board current budget yet.** Use the wiring below for planning,
+not a supply rating, temperature guarantee, or fabrication approval. The
+previous per-rail subtotals and 6.6 W estimate were not reconciled to the PCB.
 
-## Rails (as placed)
+## Rail topology
 
-| Rail | Source | Loads |
-|---|---|---|
-| `+5V_RF` | J1 5 V input via F1 (2.5 A PTC), D1 | RF/IF amps, mixers, ADC driver |
-| `SW_3V3` | U1 TLV62569DBVR | RP2040, flash, PHY I/O, FPGA I/O, digital |
-| `SW_1V2` | U2 TLV62569DBVR | FPGA core/PLL, PHY core |
-| `+2V5_AUX` | U3 TLV75525PDBVR | FPGA auxiliary |
-| `+3V3_ANA` | U4 TPS7A8300ARGWT (low noise) | synthesisers, RF path, ADC, clocks |
+| Rail | Source and selected loads |
+|---|---|
+| `VIN_FUSED` | J1 nominal 5 V through F1; D1 is a shunt TVS, not a series element |
+| `+5V_RF` | `VIN_FUSED` through FB1; includes U51 ADL5801 and U74 AD8351 |
+| `+3V3_DIG` | U1 TLV62569 through L1; `SW_3V3` is the switch node |
+| `+1V2_CORE` | U2 TLV62569 through L2; `SW_1V2` is the switch node |
+| `+2V5_AUX` | U3 TLV75525 from `+3V3_DIG`; include this load at U1, without double-counting it in input power |
+| `+3V3_ANA` | U4 TPS7A8300A from `VIN_FUSED`. Includes U40 LMX2592, U41 ADF4360-1, U63 LTC5548, and U73 LT5560, plus other analog loads |
 
-## Estimated load per rail
+Verified on the main PCB at `2bc3f26a594cbd6987dda518dc89c138eb122439`:
+U41 pins 2/6/21/23, U63 pin 9, and U73 pins 2/7 are on `+3V3_ANA`,
+**not** `+5V_RF`. The routed PR #71 candidate agrees on these assignments.
 
-Datasheet-typical active currents; the FPGA figure is design-dependent and the RF
-figure assumes **one** lane enabled at a time (which firmware must enforce).
+## U4 dissipation sensitivity
 
-| Rail | Device | Ref | Est. current | Basis |
-|---|---|---|---|---|
-| `+5V_RF` | ADL5801 mixer | U51 | 100 mA | datasheet typical |
-| | LTC5548 mixer | U63 | 200 mA | datasheet typical |
-| | LT5560 mixer | U73 | 20 mA | datasheet typical |
-| | GRF4001 LNA | U50/U60 | 60 mA each | datasheet typical |
-| | GRF2101 LNA | U61/62/66/67 | 60 mA each | datasheet typical |
-| | GRF2013 IF amp | U71/U75 | 80 mA each | datasheet typical |
-| | AD8351 ADC driver | U74 | 30 mA | datasheet typical |
-| | ADF4360-1 synth | U41 | 50 mA | datasheet typical |
-| | PE4312 DSA | U72 | 1 mA | negligible |
-| | **`+5V_RF` subtotal** | | **≈ 0.9 – 1.1 A** | one lane at a time |
-| `+3V3_ANA` | LMX2592 synth | U40 | 120 mA | datasheet typical |
-| | AD9215 ADC (AVDD) | U21 | 40 mA | ~120 mW |
-| | clock tree (SiT8209 + buffers) | Y40/U42 | 60 mA | datasheet typical |
-| | **`+3V3_ANA` subtotal** | | **≈ 0.22 A** | |
-| `SW_3V3` | RP2040 | U10 | 50 mA | core + I/O, no radio |
-| | W25Q16 flash | U11 | 5 mA | idle |
-| | KSZ9031 (I/O) | U30 | 60 mA | 1000BASE-T |
-| | FPGA VCCIO0/1/2 | U20 | 50 mA | I/O dependent |
-| | **`SW_3V3` subtotal** | | **≈ 0.17 A** | |
-| `SW_1V2` | FPGA core + PLL | U20 | 100 mA | design dependent |
-| | KSZ9031 core | U30 | 150 mA | 1000BASE-T |
-| | **`SW_1V2` subtotal** | | **≈ 0.25 A** | |
-| `+2V5_AUX` | FPGA auxiliary | U20 | 20 mA | |
+At 5.0 V input and 3.3 V output, the U4 pass element dissipates about
+1.7 W per ampere of analog-rail load. The current values below are test
+points, **not** operating bounds or a sum of simultaneously active parts.
 
-## Totals and implications
+| Assumed analog load | Pass-element loss | Rise using TI's RGW reference-board θJA (33.4 °C/W) |
+|---:|---:|---:|
+| 0.25 A | 0.425 W | 14.2 °C |
+| 0.50 A | 0.850 W | 28.4 °C |
+| 0.75 A | 1.275 W | 42.6 °C |
 
-| Rail | Voltage | Est. current | Est. power |
-|---|---|---|---|
-| `+5V_RF` | 5.0 V | ~1.0 A | ~5.0 W |
-| `SW_3V3` | 3.3 V | ~0.17 A | ~0.56 W |
-| `+3V3_ANA` | 3.3 V | ~0.22 A | ~0.73 W |
-| `SW_1V2` | 1.2 V | ~0.25 A | ~0.30 W |
-| `+2V5_AUX` | 2.5 V | ~0.02 A | ~0.05 W |
-| **Total** | | | **≈ 6.6 W** |
+These figures exclude quiescent dissipation and nearby heat sources. The
+reference-board thermal resistance is not a thermal model of this PCB or its
+enclosure. As a scale check, TI lists 250 mA for the LMX2592 at one 6 GHz,
+0 dBm output, and ADI cites 120 mA for the LTC5548 and characterizes the
+bias-adjustable LT5560 at 10 mA. Those are device reference conditions, not
+validated board-mode currents.
 
-Notes that matter for bring-up:
+## Pre-order checks and first-article validation
 
-1. **The RF rail dominates.** ~5 W of the ~6.6 W is the analog front end. Firmware
-   must enable exactly one RF lane (`LNA_EN_*` / `RF_H*_ENABLE` / `MIXER_EN_HIGH`)
-   and never all of them — concurrent operation is a thermal/electrical question
-   for first-article test, and this design deliberately does not assume it works.
-2. **The 5 V PTC is 2.5 A** (F1). The estimate sits at ~1 A, so there is headroom,
-   but a stuck-on enable could approach it — the fault detection in the RP2040
-   firmware watches for that.
-3. **The 1.5 V headroom on the 5 V rail** (5 V in, `SW_3V3`/`SW_1V2` bucks, one
-   LDO) is why `+5V_RF` exists at all rather than running the amps from 3.3 V.
-4. **No thermal modelling is claimed.** ~6.6 W in an unknown enclosure is a
-   first-article measurement, not a calculation.
+- Before ordering, build a mode-by-mode rail load budget for startup, idle,
+  and sustained receive with the exact firmware/FPGA build and Ethernet
+  state. Establish one enabled receive path at a time. Include regulator
+  efficiency and startup transients when sizing J1, the PTC and FB1. The
+  PTC marking is not a supply current target.
+- Check the `+3V3_ANA` setpoint, expected ripple and thermal margin against the actual
+  fitted decoupling and board/enclosure conditions. Confirm C12's complete
+  part number and effective output capacitance under 3.3 V bias, temperature,
+  and tolerance, not just its 47 µF nominal marking. TI requires at least
+  25 µF effective output capacitance for stability.
+- Follow the [first-article validation plan](hardware/v2/FIRST_ARTICLE_VALIDATION.md)
+  and log measured rail currents, temperatures, and ripple. Passing a
+  screening calculation does not clear fabrication or performance gates.
 
-## How to replace this with real numbers
-
-Per rail, at first article:
-1. Current: series shunt + DMM, or a bench supply's readback, at each rail with
-   the design in its worst-case combination (raw mode, one RF lane, link up).
-2. FPGA: Diamond's Power Calculator (`Power Estimator 3.14`) with the real
-   placed-and-routed design and the measured toggle rates.
-3. RF: measure per lane, confirm only one is ever enabled, and record die/case
-   temperature under sustained operation.
+Primary device references: [TPS7A83A](https://www.ti.com/lit/ds/symlink/tps7a83a.pdf),
+[LMX2592](https://www.ti.com/product/LMX2592),
+[LTC5548](https://www.analog.com/en/products/ltc5548.html), and
+[LT5560](https://www.analog.com/en/products/lt5560.html).
