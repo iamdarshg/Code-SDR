@@ -58,10 +58,10 @@ HIGH C SMA, 6.8-9.2 GHz -> GRF2101 ----------------------+-> QPC6144
 HIGH D SMA, 8.0-10 GHz -> GRF2101 -> GRF2101 ------------+     |
                                                             LTC5548
                                                               |
-             +-------------------- 2.43625 GHz IF ------------+
+             +-------------------- 2.42625 GHz IF ------------+
              |
  BGS12 selector -> QPQ1909 -> GRF2013 -> PE4312 -> GRF2013
-   -> LT5560 with fixed 2.410 GHz LO
+   -> LT5560 with fixed 2.400 GHz LO
    -> 6.25-46.25 MHz, 9-pole differential LPF
    -> AD8351 -> AD9215 at 100 MSPS -> CrossLink FPGA -> RGMII
 ```
@@ -98,10 +98,15 @@ comparison.
 
 ## Frequency plan
 
-First IF is 2436.25 MHz. The 40 MHz wanted band is 2416.25-2456.25 MHz, inside
-the QPQ1909 passband. The fixed ADF4360-1 LO is 2410 MHz, generated exactly
+First IF is 2426.25 MHz. The 40 MHz wanted band is 2406.25-2446.25 MHz, inside
+the QPQ1909 passband. U41, the fixed ADF4360-1 LO, is designed for 2400 MHz
 from the shared 100 MHz reference with `R=20`, 5 MHz PFD and integer
-`N=482` (`P=16`, `B=30`, `A=2`). The second IF is 26.25 MHz.
+`N=480` (`P=16`, `B=30`, `A=0`). The second IF is 26.25 MHz.
+The nominal second-image band is 2353.75-2393.75 MHz. No nominal BAW
+passband overlap is predicted, but transition attenuation from 2390 to
+2393.75 MHz and system image rejection are unverified.
+See the [frequency plan](redesign/FREQUENCY_PLAN.csv) and its
+[arithmetic validator](redesign/validate_plan.py); these are not bench results.
 
 At 100 MSPS the wanted real ADC band is 6.25-46.25 MHz, leaving 3.75 MHz to
 Nyquist. The implemented filter is down approximately 20.6 dB at 53.75 MHz,
@@ -109,15 +114,15 @@ Nyquist. The implemented filter is down approximately 20.6 dB at 53.75 MHz,
 
 | Selected path | RF range | First-LO mode and range |
 |---|---:|---:|
-| LOW | 0.100-2.500 GHz | high side, 2.53625-4.93625 GHz |
-| A | 2.300-4.200 GHz | high side, 4.73625-6.63625 GHz |
-| B | 4.200-6.800 GHz | high side, 6.63625-9.23625 GHz |
-| C high-side segment | 6.800-7.350 GHz | high side, 9.23625-9.78625 GHz |
-| C low-side segment | 7.150-9.200 GHz | low side, 4.71375-6.76375 GHz |
-| D | 8.000-10.000 GHz | low side, 5.56375-7.56375 GHz |
+| LOW | 0.100-2.500 GHz | high side, 2.52625-4.92625 GHz |
+| A | 2.300-4.200 GHz | high side, 4.72625-6.62625 GHz |
+| B | 4.200-6.800 GHz | high side, 6.62625-9.22625 GHz |
+| C high-side segment | 6.800-7.350 GHz | high side, 9.22625-9.77625 GHz |
+| C low-side segment | 7.150-9.200 GHz | low side, 4.72375-6.77375 GHz |
+| D | 8.000-10.000 GHz | low side, 5.57375-7.57375 GHz |
 
 The overlaps make coverage continuous. The LMX2592 upper requirement is
-9786.25 MHz, 13.75 MHz below its 9800 MHz rated limit.
+9776.25 MHz, 23.75 MHz below its 9800 MHz rated limit.
 
 The QPC6144 physical routing maps RF4/RF3/RF2/RF1 to C/A/B/D respectively.
 With `V3=0`, firmware uses:
