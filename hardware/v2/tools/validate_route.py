@@ -105,21 +105,15 @@ def main() -> None:
                 }
             )
 
-    if forbidden_plane_items:
-        raise AssertionError(
-            "Signal routing exists on solid In1/In2 ground plane: "
-            + ", ".join(sorted(set(forbidden_plane_items)))
-        )
-    if critical_vias:
-        raise AssertionError(
-            "Protected analog route contains vias: "
-            + ", ".join(sorted(set(critical_vias)))
-        )
-    if critical_wrong_layers:
-        raise AssertionError(
-            "Protected analog route left F.Cu: "
-            + ", ".join(sorted(set(critical_wrong_layers)))
-        )
+    # Do not let an earlier layer failure hide the independent matching checks.
+    failures: list[str] = []
+    for label, nets in (
+        ("Tracks on reserved In1.Cu/In2.Cu", forbidden_plane_items),
+        ("Protected analog route contains vias", critical_vias),
+        ("Protected analog route left F.Cu", critical_wrong_layers),
+    ):
+        if nets:
+            failures.append(f"{label}: " + ", ".join(sorted(set(nets))))
 
     def aggregate(net_names: tuple[str, ...]) -> tuple[float, int]:
         length = 0.0
@@ -127,15 +121,19 @@ def main() -> None:
         for net_name in net_names:
             data = rows.get((router_class_for_net(net_name), net_name))
             if data is None:
-                raise AssertionError(f"Routed net is missing from statistics: {net_name}")
+                raise KeyError(net_name)
             length += float(data["length_mm"])
             vias += int(data["vias"])
         return length, vias
 
     matching_errors: list[str] = []
     for positive, negative, tolerance_mm, description in MATCHED_PAIRS:
-        positive_length, positive_vias = aggregate(positive)
-        negative_length, negative_vias = aggregate(negative)
+        try:
+            positive_length, positive_vias = aggregate(positive)
+            negative_length, negative_vias = aggregate(negative)
+        except KeyError as error:
+            matching_errors.append(f"{description}: missing routed net {error.args[0]}")
+            continue
         skew = abs(positive_length - negative_length)
         if skew > tolerance_mm or positive_vias != negative_vias:
             matching_errors.append(
@@ -146,12 +144,16 @@ def main() -> None:
     def bus_lengths(signal_names: tuple[str, ...]) -> list[float]:
         return [aggregate((name, f"{name}_FPGA"))[0] for name in signal_names]
 
-    adc_lengths = [aggregate((f"ADC_D{index}",))[0] for index in range(10)]
-    if max(adc_lengths) - min(adc_lengths) > 5.0:
-        matching_errors.append(
-            "ADC data-bus skew exceeds 5.0 mm: "
-            + ", ".join(f"D{index}={length:.3f}" for index, length in enumerate(adc_lengths))
-        )
+    try:
+        adc_lengths = [aggregate((f"ADC_D{index}",))[0] for index in range(10)]
+    except KeyError as error:
+        matching_errors.append(f"ADC data bus: missing routed net {error.args[0]}")
+    else:
+        if max(adc_lengths) - min(adc_lengths) > 5.0:
+            matching_errors.append(
+                "ADC data-bus skew exceeds 5.0 mm: "
+                + ", ".join(f"D{index}={length:.3f}" for index, length in enumerate(adc_lengths))
+            )
 
     rgmii_tx_names = (
         "RGMII_TXD0", "RGMII_TXD1", "RGMII_TXD2", "RGMII_TXD3", "RGMII_TX_EN"
@@ -163,7 +165,11 @@ def main() -> None:
         ("RGMII TX", rgmii_tx_names),
         ("RGMII RX", rgmii_rx_names),
     ):
-        lengths = bus_lengths(signal_names)
+        try:
+            lengths = bus_lengths(signal_names)
+        except KeyError as error:
+            matching_errors.append(f"{description}: missing routed net {error.args[0]}")
+            continue
         if max(lengths) - min(lengths) > 5.0:
             matching_errors.append(
                 f"{description} data/control skew exceeds 5.0 mm: "
@@ -174,15 +180,17 @@ def main() -> None:
             )
 
     if matching_errors:
-        raise AssertionError(
-            "Length/via matching checks failed:\n  " + "\n  ".join(matching_errors)
+        failures.append(
+            "Length/via matching checks failed:\n    " + "\n    ".join(matching_errors)
         )
+    if failures:
+        raise AssertionError("Route invariants failed:\n  " + "\n  ".join(failures))
 
     track_segments = sum(int(data["track_segments"]) for data in rows.values())
     vias = sum(int(data["vias"]) for data in rows.values())
     print(
         f"Route invariants valid: {track_segments} segments, {vias} vias, "
-        "solid In1/In4 preserved, protected analog F.Cu-only, high-speed skew valid"
+        "no tracks on reserved In1.Cu/In2.Cu, protected analog F.Cu-only, high-speed skew valid"
     )
 
 
