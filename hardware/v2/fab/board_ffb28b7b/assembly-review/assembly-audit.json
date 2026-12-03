@@ -9,19 +9,20 @@
     "R156"
   ],
   "mounts": {
-    "SMD": 352,
+    "SMD": 361,
     "THT": 3,
-    "Hybrid": 16
+    "Hybrid": 7
   },
   "bom_review_groups": 251,
   "verification_buckets": {
     "VALUE_PACKAGE_VERIFY_LIMITS": 173,
     "SPEC_REVIEW_CRITICAL_PASSIVE": 107,
     "EXPLICIT_MPN_VERIFY_SOURCE": 3,
-    "VERIFY_SCHEMATIC_PART_AND_ORDER_SUFFIX": 49,
+    "VERIFY_SCHEMATIC_PART_AND_ORDER_SUFFIX": 40,
     "SELECT_EXACT_PART": 34,
     "HOLD_VERIFY_EDGE_LAUNCH": 2,
-    "HOLD_VERIFY_RATE_AND_EDGE_LAUNCH": 3
+    "HOLD_VERIFY_RATE_AND_EDGE_LAUNCH": 3,
+    "VERIFIED_VENDOR_MPN_STOCK_PENDING": 9
   },
   "differing_native_position_rows": [],
   "schematic_board_footprint_name_deltas": []
