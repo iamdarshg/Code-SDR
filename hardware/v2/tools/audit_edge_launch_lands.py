@@ -24,6 +24,9 @@ def overlap(a, b):
 
 
 def nominal_outline(board):
+    if any(s.GetLayer() == pcbnew.Edge_Cuts
+           for f in board.GetFootprints() for s in f.GraphicalItems()):
+        raise ValueError("footprint-local Edge.Cuts are not supported by this rectangular audit")
     edges = [s for s in board.GetDrawings() if s.GetLayer() == pcbnew.Edge_Cuts]
     if len(edges) != 4 or any(s.GetShape() != pcbnew.SHAPE_T_SEGMENT for s in edges):
         raise ValueError("expected four straight rectangular outline segments")
@@ -54,7 +57,14 @@ def inspect(path):
     if board is None:
         raise ValueError("KiCad did not load the board")
     rect = nominal_outline(board)
-    f_by_reference = {f.GetReference(): f for f in board.GetFootprints()}
+    f_by_reference = {}
+    for f in board.GetFootprints():
+        ref = f.GetReference()
+        if ref not in TARGETS:
+            continue
+        if ref in f_by_reference:
+            raise ValueError(f"{ref}: duplicate SMA reference")
+        f_by_reference[ref] = f
     rows = []
     for ref in TARGETS:
         f = f_by_reference.get(ref)
