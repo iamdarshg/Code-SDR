@@ -8,3 +8,9 @@ Source: Code-SDR V2 PR #71, commit `3bc2d383948723b0ca256ce39eadacb919fcb6d0`, b
 - Follow [PCBWay file requirements](https://www.pcbway.com/assembly-file-requirements.html) and [PCBWay assembly ordering guide](https://www.pcbway.com/smt_ordering_guide.html). PCBWay-supplied first; Mouser only if the exact substitute and assembly acceptance are confirmed independently.
 
 This is a reconciliation candidate, not a manufacturing release. RF return paths, endpoint skew, and exact schematic parity remain separate gates. Do not combine these CSVs with an older package.
+
+## RF launch purchase hold
+
+J50 and J60–J63 name the exact intended Molex 73251-1153 in the footprint. That identity is now explicit in the BOM, not approved to order. The [exact customer drawing](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/732/73251/732511153_sd.pdf) gives a DC–6 GHz electrical range, while the [exact product page](https://www.molex.com/en-us/products/part-detail/732511153) lists 18 GHz. For J61–J63 (>6 GHz), require the exact lot/orderable part's usable frequency and configured launch from the manufacturer or select a part with matching published rating and rerun placement/launch checks. Do not treat a product-page listing or an alternate part as verified RF performance.
+
+On the exact 101.6 mm board, the signal-land centers of J50/J60/J62/J63 lie 1.72 mm outside the nominal outline; their inside copper reach is only 0.82 mm. J61 is placed differently and its land straddles the nominal edge. Copperline's outside-terminal warnings reflect the authored geometry, not a smaller board bounding box. Confirm the footprint's board-edge datum, remaining copper after routing the edge, solder land and paste coverage against the vendor drawing and actual board edge. No blind rotation, footprint swap or routing workaround.
