@@ -1,0 +1,9 @@
+Code-SDR U2/C6 backside prototype only, not a release.
+Base PR #71: 3bc2d383948723b0ca256ce39eadacb919fcb6d0
+Base board SHA-256: ffb28b7b912e77b0107ced50eed04e60f3d6088302d6970592a4662a4e694150
+Verified local refilled variant SHA-256 (new track IDs may differ): 0924e40266f1312caa77756508f298fa5e447164068049c895600bb481583a75
+
+
+Alternative KiCad 10.0.8 recipe: run `python3 prototype.py Code-SDR-V2.kicad_pcb scratch/Code-SDR-V2.kicad_pcb` with KiCad's Python module. Use a separate scratch directory with unchanged matching project and schematic sidecars. Refill zones on the scratch board, then run KiCad DRC with all severities and schematic parity. Restore only any incidental .kicad_pro metadata changes, then rerun DRC with original project settings and no save. UUIDs of new tracks/vias can differ on regeneration.
+Final DRC original project: baseline and variant each 0 errors, 0 unconnected, 215 layout warnings (199 library mismatches, 9 track dangling, 7 via dangling), and 263 schematic parity warnings (199 field mismatches, 64 net conflicts). All warning identities are the same except C6 library mismatch drops out and C309 library mismatch appears. C309's complete serialized footprint is byte-identical to a KiCad 10 untouched control. No new verified connectivity or clearance fault.
+All 373 references matched for footprint/pad UUID and pad-number-to-net mapping. C6 alone moved: F.Cu (6.78,78.26) to B.Cu (10.8,80.9), flipped; VIN pad-center separation 6.345 to 1.094 mm; GND 2.068 to 2.025 mm. Local explicit centerline routing between U2 and C6 now 2.352 mm VIN and 3.640 mm GND on copper (via barrels excluded). Added two out-of-pad transitions; did not measure ripple/current-loop inductance. Check underside clearance and two-sided assembly acceptance before retaining this variant. KiCad 10 upgrades board serialization; no snippets, project file, production package or RF geometry were released. Do not send generated variant to fabrication.
