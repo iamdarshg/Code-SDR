@@ -44,8 +44,12 @@ def main():
     for ext in ('.kicad_pro','.kicad_dru','.kicad_sch'):
         f=a.source.with_suffix(ext)
         if f.exists():shutil.copy2(f,a.out/f.name)
-    sheets=a.source.parent/'sheets'
-    if sheets.is_dir():shutil.copytree(sheets,a.out/'sheets')
+    for rel in ('fp-lib-table','sym-lib-table','CodeSDR.kicad_sym'):
+        f=a.source.parent/rel
+        if f.is_file():shutil.copy2(f,a.out/rel)
+    for rel in ('sheets','CodeSDR.pretty'):
+        folder=a.source.parent/rel
+        if folder.is_dir():shutil.copytree(folder,a.out/rel)
     (a.out/a.source.name).write_bytes(out)
     print("UNFILLED EXPERIMENT ONLY",hashlib.sha256(out).hexdigest())
 if __name__=='__main__':main()
