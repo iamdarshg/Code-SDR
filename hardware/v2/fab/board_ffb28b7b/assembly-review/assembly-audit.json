@@ -1,0 +1,29 @@
+{
+  "board_sha256": "ffb28b7b912e77b0107ced50eed04e60f3d6088302d6970592a4662a4e694150",
+  "schematic_refs": 373,
+  "pcb_refs": 373,
+  "new_all_mount_placements": 371,
+  "old_placements": 373,
+  "excluded_dnp": [
+    "R153",
+    "R156"
+  ],
+  "mounts": {
+    "SMD": 361,
+    "THT": 3,
+    "Hybrid": 7
+  },
+  "bom_review_groups": 251,
+  "verification_buckets": {
+    "VALUE_PACKAGE_VERIFY_LIMITS": 173,
+    "SPEC_REVIEW_CRITICAL_PASSIVE": 107,
+    "EXPLICIT_MPN_VERIFY_SOURCE": 3,
+    "VERIFY_SCHEMATIC_PART_AND_ORDER_SUFFIX": 36,
+    "SELECT_EXACT_PART": 34,
+    "HOLD_VERIFY_EDGE_LAUNCH": 2,
+    "HOLD_REPLACE_6GHZ_PART_AND_VERIFY_EDGE_LAUNCH": 3,
+    "VERIFIED_VENDOR_MPN_STOCK_PENDING": 13
+  },
+  "differing_native_position_rows": [],
+  "schematic_board_footprint_name_deltas": []
+}
