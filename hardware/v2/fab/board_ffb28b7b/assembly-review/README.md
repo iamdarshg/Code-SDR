@@ -20,3 +20,7 @@ On the exact 101.6 mm board, the signal-land centers of J50/J60/J62/J63 lie 1.72
 ## Power-device identities and assembly classification
 
 U1–U9 now carry the exact Texas Instruments catalog MPN and package verified against the #71 schematic and PCB footprint. These are part-identity checks, not PCBWay availability or rail qualification. Nine IC packages with PCB thermal vias are SMD assembly parts, not hybrid parts: the drilled features belong to the exposed-pad land pattern, not protruding leads. That corrects BOM classification without changing either position or clearance. The RF launch holds above remain in force.
+
+## Data-path parts and variant traps
+
+Four exact PCB/order suffixes checked, with native pad counts and pitches: U11 Winbond W25Q16JVSNIQ (narrow SOP-8, 1.27 mm pin pitch), U20 Lattice LIF-MD6000-6JMG80I ([80-ball JMG80, 0.65 mm](https://www.latticesemi.com/api/document/download?id=52091#page=1)), U21 Analog Devices AD9215BCPZ-105 (32-lead 5 × 5 mm exposed-pad package, 105 MSPS grade), and U30 Microchip KSZ9031RNXCA (48-pin 7 × 7 mm package, 3.5 × 3.5 mm exposed pad). Microchip’s current [ordering guide](https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/KSZ9031RNX-Data-Sheet-DS00002117.pdf#page=81) gives the superficially similar `RNXCC` a 5.05 × 5.05 mm exposed pad. Do not substitute it on this land. Exact part identity is not stock, lifecycle, firmware, assembly acceptance or signal validation. No changes to CPL, geometry, or the five SMA holds.
