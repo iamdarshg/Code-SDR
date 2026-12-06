@@ -1,0 +1,1 @@
+wall=5.42 user=13.79 system=2.94 peak_rss_kb=44460

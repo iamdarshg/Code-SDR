@@ -1,0 +1,66 @@
+[
+  {
+    "case": "output",
+    "mesh_mm": 0.1,
+    "timestep_factor": 1,
+    "engine": "cpu",
+    "cells": 104244,
+    "sha256": "cf50d45a214ff6eec0e48869942f2012fd907123380f60b8621fd238f8f3e419"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.1,
+    "timestep_factor": 1,
+    "engine": "multithreaded",
+    "cells": 104244,
+    "sha256": "cf50d45a214ff6eec0e48869942f2012fd907123380f60b8621fd238f8f3e419"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.15,
+    "timestep_factor": 1,
+    "engine": "cpu",
+    "cells": 29568,
+    "sha256": "6c6305e3a11b83f4a009abdc401d7a0ea8ef8017430e4ea9bca5bf41c3d3dbfb"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.075,
+    "timestep_factor": 1,
+    "engine": "cpu",
+    "cells": 223344,
+    "sha256": "fac54b36074786d1b5625a6a73099cd5f6dbd9452e832a2d64f6bdf1d6228541"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.1,
+    "timestep_factor": 0.7,
+    "engine": "cpu",
+    "cells": 104244,
+    "sha256": "287c02de6cc21cc839623cfba903c3663209987759478344c688b4217aeeea26"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.15,
+    "timestep_factor": 1,
+    "engine": "multithreaded",
+    "cells": 29568,
+    "sha256": "6c6305e3a11b83f4a009abdc401d7a0ea8ef8017430e4ea9bca5bf41c3d3dbfb"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.075,
+    "timestep_factor": 1,
+    "engine": "multithreaded",
+    "cells": 223344,
+    "sha256": "fac54b36074786d1b5625a6a73099cd5f6dbd9452e832a2d64f6bdf1d6228541"
+  },
+  {
+    "case": "output",
+    "mesh_mm": 0.1,
+    "timestep_factor": 0.7,
+    "engine": "multithreaded",
+    "cells": 104244,
+    "sha256": "287c02de6cc21cc839623cfba903c3663209987759478344c688b4217aeeea26"
+  }
+]

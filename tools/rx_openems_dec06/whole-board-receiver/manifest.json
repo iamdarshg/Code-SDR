@@ -1,0 +1,67 @@
+[
+  {
+    "case": "10g",
+    "f_Hz": 10000000000.0,
+    "max_time_s": 1e-09,
+    "mesh_xyz": [
+      385,
+      334,
+      58
+    ],
+    "mesh_local_max_xy_mm": 0.1,
+    "sha256": "45da5f0e29cd2cbc0a932b5cd89a0b832d34cfa51a55d0d02015d671ccba6786",
+    "port": "J63"
+  },
+  {
+    "case": "7g",
+    "f_Hz": 7000000000.0,
+    "max_time_s": 1.4285714285714286e-09,
+    "mesh_xyz": [
+      385,
+      334,
+      58
+    ],
+    "mesh_local_max_xy_mm": 0.1,
+    "sha256": "a9323112246d33ae4cad27f9f20509843e711bd50b4e06bec1f28324b65722b4",
+    "port": "J62"
+  },
+  {
+    "case": "5g",
+    "f_Hz": 5000000000.0,
+    "max_time_s": 2e-09,
+    "mesh_xyz": [
+      385,
+      334,
+      58
+    ],
+    "mesh_local_max_xy_mm": 0.1,
+    "sha256": "941de0c2b65ffe03d116711f48cf4beb23df1eac572c22e49acf63f786979ea9",
+    "port": "J61"
+  },
+  {
+    "case": "wifi-ch1",
+    "f_Hz": 2412000000.0,
+    "max_time_s": 4.1459369817578775e-09,
+    "mesh_xyz": [
+      385,
+      334,
+      58
+    ],
+    "mesh_local_max_xy_mm": 0.1,
+    "sha256": "5be984cea68d80c1906b294041b6350e2f3f88d0ce19db2dcd1505f94ec9d57b",
+    "port": "J50"
+  },
+  {
+    "case": "1g",
+    "f_Hz": 1000000000.0,
+    "max_time_s": 1e-08,
+    "mesh_xyz": [
+      385,
+      334,
+      58
+    ],
+    "mesh_local_max_xy_mm": 0.1,
+    "sha256": "c1979f8d579bb4ebd162118c41ebdfe44e5d26ec380c8e6dcfbc2e13768b23f9",
+    "port": "J50"
+  }
+]
