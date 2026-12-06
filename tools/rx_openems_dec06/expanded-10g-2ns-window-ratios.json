@@ -1,0 +1,59 @@
+{
+  "frequency_hz": 10000000000.0,
+  "samples_per_window": 64,
+  "window_end_ns": [
+    1.6,
+    2.0
+  ],
+  "ratio_reference": "J63 total voltage, not incident power",
+  "ports": {
+    "J63": {
+      "first_ratio": 1.0,
+      "last_ratio": 1.0,
+      "amplitude_change_db": 0.0,
+      "phase_change_deg": 0.0
+    },
+    "U63_2": {
+      "first_ratio": 0.0028123280584752297,
+      "last_ratio": 0.0021072101476666016,
+      "amplitude_change_db": -2.507162615350527,
+      "phase_change_deg": 28.84546135643213
+    },
+    "U63_3": {
+      "first_ratio": 0.0031372282520581163,
+      "last_ratio": 0.0004410644288262974,
+      "amplitude_change_db": -17.04088166713992,
+      "phase_change_deg": -87.76198827339863
+    },
+    "U63_5": {
+      "first_ratio": 0.04903585078782471,
+      "last_ratio": 0.038547735117765526,
+      "amplitude_change_db": -2.0902969759951135,
+      "phase_change_deg": -4.274897069443991
+    },
+    "U63_11": {
+      "first_ratio": 0.005168560300207165,
+      "last_ratio": 0.010577923699411268,
+      "amplitude_change_db": 6.220616852172797,
+      "phase_change_deg": 17.90717651841414
+    },
+    "U21_29": {
+      "first_ratio": 0.0013038655523288638,
+      "last_ratio": 0.001024197705558776,
+      "amplitude_change_db": -2.0969802598398553,
+      "phase_change_deg": 17.962775201675885
+    },
+    "U21_30": {
+      "first_ratio": 0.0008400804440478046,
+      "last_ratio": 0.0005746769892283807,
+      "amplitude_change_db": -3.2979413446413606,
+      "phase_change_deg": 21.216573282806113
+    },
+    "ADC_DIFF": {
+      "first_ratio": 0.0006009655603655477,
+      "last_ratio": 0.0005534571995079264,
+      "amplitude_change_db": -0.7153108660034315,
+      "phase_change_deg": 22.797396977503745
+    }
+  }
+}
