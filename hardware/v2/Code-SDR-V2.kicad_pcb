@@ -408,6 +408,70 @@
 	(net 258 "LMX_LF_DAMP")
 	(net 259 "PHY_RESET_CT")
 	(net 260 "RP_XOUT_DRIVE")
+	(net 261 "unconnected-(U21-DNC-Pad8)")
+	(net 262 "unconnected-(U6-CT-Pad5)")
+	(net 263 "unconnected-(T50-NC-Pad6)")
+	(net 264 "unconnected-(U20-DPHY_P_4-PadB4)")
+	(net 265 "unconnected-(U40-NC-Pad30)")
+	(net 266 "unconnected-(U40-NC-Pad5)")
+	(net 267 "unconnected-(U20-VCCA_DPHY1-PadD4)")
+	(net 268 "unconnected-(U40-NC-Pad32)")
+	(net 269 "unconnected-(U4-1.6V-Pad11)")
+	(net 270 "unconnected-(U20-DPHY_N_1-PadA1)")
+	(net 271 "unconnected-(U21-DNC-Pad3)")
+	(net 272 "unconnected-(U42-Y3-Pad7)")
+	(net 273 "unconnected-(U21-DNC-Pad5)")
+	(net 274 "unconnected-(U20-DPHY_N_3-PadA3)")
+	(net 275 "unconnected-(T60-NC-Pad2)")
+	(net 276 "unconnected-(U20-DPHY_P_3-PadB3)")
+	(net 277 "unconnected-(U51-NC-Pad22)")
+	(net 278 "unconnected-(U4-PG-Pad4)")
+	(net 279 "unconnected-(U4-800mV-Pad10)")
+	(net 280 "unconnected-(U20-DPHY_P_5-PadB5)")
+	(net 281 "unconnected-(U20-PB16D-PadJ8)")
+	(net 282 "unconnected-(U21-DNC-Pad7)")
+	(net 283 "unconnected-(U20-PB38D-PadJ4)")
+	(net 284 "unconnected-(U20-DPHY_P_1-PadB1)")
+	(net 285 "unconnected-(U7-CT-Pad5)")
+	(net 286 "unconnected-(U4-400mV-Pad9)")
+	(net 287 "unconnected-(U20-DPHY_N_4-PadA4)")
+	(net 288 "unconnected-(U20-VCCA_DPHY0-PadE7)")
+	(net 289 "unconnected-(U20-DPHY_N_6-PadA6)")
+	(net 290 "unconnected-(U4-200mV-Pad7)")
+	(net 291 "unconnected-(U21-DNC-Pad1)")
+	(net 292 "unconnected-(U4-100mV-Pad6)")
+	(net 293 "unconnected-(U20-DPHY_N_10-PadA10)")
+	(net 294 "unconnected-(U20-PB43C-PadK3)")
+	(net 295 "unconnected-(J11-Pin_6-Pad6)")
+	(net 296 "unconnected-(U20-VCCPLL_DPHY1-PadD2)")
+	(net 297 "unconnected-(U20-DPHY_P_6-PadB6)")
+	(net 298 "unconnected-(U20-DPHY_P_10-PadB10)")
+	(net 299 "unconnected-(U20-DPHY_N_9-PadA9)")
+	(net 300 "unconnected-(J11-Pin_8-Pad8)")
+	(net 301 "unconnected-(J11-Pin_7-Pad7)")
+	(net 302 "unconnected-(U4-SNS-Pad2)")
+	(net 303 "unconnected-(U8-CT-Pad5)")
+	(net 304 "unconnected-(J10-ID-Pad4)")
+	(net 305 "unconnected-(U21-DNC-Pad6)")
+	(net 306 "unconnected-(U20-DPHY_N_5-PadA5)")
+	(net 307 "unconnected-(U30-NC-Pad13)")
+	(net 308 "unconnected-(U3-NC-Pad4)")
+	(net 309 "unconnected-(U20-DPHY_P_8-PadB8)")
+	(net 310 "unconnected-(U20-PB48-PadD1)")
+	(net 311 "unconnected-(U4-50mV-Pad5)")
+	(net 312 "unconnected-(U20-DPHY_P_2-PadB2)")
+	(net 313 "unconnected-(T70-NC-Pad6)")
+	(net 314 "unconnected-(U20-DPHY_P_7-PadB7)")
+	(net 315 "unconnected-(U20-PB6D-PadJ9)")
+	(net 316 "unconnected-(U20-DPHY_N_2-PadA2)")
+	(net 317 "unconnected-(U20-DPHY_P_9-PadB9)")
+	(net 318 "unconnected-(U30-NC-Pad47)")
+	(net 319 "unconnected-(U20-VCCPLL_DPHY0-PadD7)")
+	(net 320 "unconnected-(U20-DPHY_N_8-PadA8)")
+	(net 321 "unconnected-(U5-CT-Pad5)")
+	(net 322 "unconnected-(U20-DPHY_N_7-PadA7)")
+	(net 323 "unconnected-(U30-LDO_O-Pad43)")
+	(net 324 "unconnected-(U40-NC-Pad28)")
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "000f72c0-8a2f-44b2-8076-223664ae2358")
@@ -584,7 +648,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_PLL_1V2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -724,7 +788,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "VIN_FUSED local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -845,7 +909,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF_VTUNE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -966,7 +1030,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1087,7 +1151,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCC_1V2 local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1347,7 +1411,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1468,7 +1532,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADL5801 Figure 99 differential shunt L3; Coilcraft 0402HP-2N7XGRW starting value; tune on actual board"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1575,7 +1639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bgs12wn6-datasheet-en.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1587,7 +1651,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "First-IF low/high path selector at 2.42625 GHz"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1765,7 +1829,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_MODE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1893,7 +1957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1905,7 +1969,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Control processor only; no ESC or motor-power functions"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2858,7 +2922,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3099,7 +3163,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_VCM local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3220,7 +3284,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF2101 4.2_6.8GHz input series match/DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3354,7 +3418,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LTC5548 RF-input DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3488,7 +3552,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3609,7 +3673,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3730,7 +3794,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3851,7 +3915,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Differential anti-alias ladder shunt capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3971,7 +4035,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_LF_DAMP local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4092,7 +4156,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4213,7 +4277,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDL_1V2 local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -4353,7 +4417,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "AD8351 INLO AC coupling"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4473,7 +4537,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "VIN_FUSED local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4594,7 +4658,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_REF_N local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4835,7 +4899,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5096,7 +5160,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_REFT local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5236,7 +5300,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RP_XIN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5357,7 +5421,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VBIAS1 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5598,7 +5662,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_HB_LNA_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5854,7 +5918,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Differential anti-alias ladder shunt capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5962,7 +6026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ad9215.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5974,7 +6038,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10-bit ADC operated at 100 MSPS (105 MSPS maximum); DNC pins intentionally floating"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6246,6 +6310,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 291 "unconnected-(U21-DNC-Pad1)")
 			(uuid "76c0961a-2af2-4e94-b283-7b7f8930f48f")
 		)
 		(pad "2" smd roundrect
@@ -6261,6 +6326,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 271 "unconnected-(U21-DNC-Pad3)")
 			(uuid "3194bcfd-de85-4812-b5a4-2c479cd34446")
 		)
 		(pad "4" smd roundrect
@@ -6276,6 +6342,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 273 "unconnected-(U21-DNC-Pad5)")
 			(uuid "3448f18f-9e3c-4b69-897a-9456bbf35017")
 		)
 		(pad "6" smd roundrect
@@ -6283,6 +6350,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 305 "unconnected-(U21-DNC-Pad6)")
 			(uuid "a71c39cb-5028-467b-8037-cd403b9ae4bb")
 		)
 		(pad "7" smd roundrect
@@ -6290,6 +6358,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 282 "unconnected-(U21-DNC-Pad7)")
 			(uuid "57d2561c-cefc-4311-a4d9-92c1a16d6cfb")
 		)
 		(pad "8" smd roundrect
@@ -6297,6 +6366,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 261 "unconnected-(U21-DNC-Pad8)")
 			(uuid "051af15f-098c-4fd2-bd97-123ce6f29ac5")
 		)
 		(pad "9" smd roundrect
@@ -6666,7 +6736,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6787,7 +6857,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF2013 input DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6921,7 +6991,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7049,7 +7119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/TC1-1-13M+.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7062,7 +7132,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LTC5548 datasheet-recommended 1:1, 50 ohm differential-to-single-ended IF transformer"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7193,6 +7263,7 @@
 			(size 1.65 0.76)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 275 "unconnected-(T60-NC-Pad2)")
 			(uuid "3b2591f8-2ad4-458f-8446-a56ff84a4d03")
 		)
 		(pad "3" smd roundrect
@@ -7275,7 +7346,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7396,7 +7467,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCC_1V2 local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7536,7 +7607,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDL_1V2 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7676,7 +7747,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7785,7 +7856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/en/products/lt5560.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7797,7 +7868,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2.400 GHz second mixer producing 26.25 MHz center IF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8365,7 +8436,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF_CC local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8727,7 +8798,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8982,7 +9053,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9103,7 +9174,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9464,7 +9535,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDL_1V2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9712,7 +9783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/KSZ9031RNX-Data-Sheet-DS00002117J.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9724,7 +9795,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Gigabit RGMII PHY using external 1.2 V rail; LDO_O left floating"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10127,6 +10198,7 @@
 			(size 0.25 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 307 "unconnected-(U30-NC-Pad13)")
 			(uuid "bcebd927-d2fd-49af-b5d6-ba26da510b0f")
 		)
 		(pad "14" smd roundrect
@@ -10367,6 +10439,7 @@
 			(size 0.25 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 323 "unconnected-(U30-LDO_O-Pad43)")
 			(uuid "edea5525-2d0f-4a95-a5b5-26642ee3bf21")
 		)
 		(pad "44" smd roundrect
@@ -10398,6 +10471,7 @@
 			(size 0.25 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 318 "unconnected-(U30-NC-Pad47)")
 			(uuid "da96cbee-01c5-4553-aa5c-f05dab979eed")
 		)
 		(pad "48" smd roundrect
@@ -10657,7 +10731,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Analog regulator feed-forward capacitor; output ceramics require >=25uF total effective capacitance"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11051,7 +11125,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11532,7 +11606,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11640,7 +11714,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/short-data-sheet/PESD1V0R1BCSF_SDS.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11652,7 +11726,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.1 pF RF-port ESD protection; avoids the multi-pF low-band TVS loss"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12002,7 +12076,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VREF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12123,7 +12197,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB_VBUS_SENSE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12244,7 +12318,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12365,7 +12439,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12846,7 +12920,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_HA_LNA_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12968,7 +13042,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2101/GRF2101DS.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12980,7 +13054,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4.2_6.8GHz manufacturer-characterized GRF2101 match; inactive branch is disabled"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13132,7 +13206,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MAG_CT1 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13241,7 +13315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://productfinder.pulseelectronics.com/api/open/part-attachments/datasheet/JK0654219NL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13254,7 +13328,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Integrated 1:1 magnetics and shielded RJ45; footprint is release-specific"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13613,7 +13687,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX2592 RF-output DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13747,7 +13821,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13887,7 +13961,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+2V5_AUX local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14008,7 +14082,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO1_3V3 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14135,7 +14209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2013/GRF2013DS.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14147,7 +14221,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Second 2.4 GHz IF gain block after the fail-safe DSA; restores 10-bit ADC quantization margin on the 8-10 GHz worst-case path"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14300,7 +14374,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDH_3V3 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14440,7 +14514,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14561,7 +14635,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO1_3V3 local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14688,7 +14762,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/412/QPQ1909_Data_Sheet-1815271.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14700,7 +14774,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2402.5-2493.5 MHz BAW filter; public five-pin pinout and complete 40 MHz channel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14836,7 +14910,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14976,7 +15050,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "HF option only: fit R153/R156, omit C208/C210, disable U50. Passive 10 MHz-2.5 GHz coverage trades LNA gain/noise performance for bandwidth. Both endpoint links are omitted in the standard amplified population."
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15274,7 +15348,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_PLL_1V2 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15414,7 +15488,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADL5801 driven RF input AC coupling"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15521,7 +15595,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qorvo.com/products/d/da010159"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15533,7 +15607,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "50 MHz to 10 GHz high-isolation SP4T after the branch LNAs; LC0/LC1 low select 1.8 V logic and V3/VSS are grounded"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15891,7 +15965,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/short-data-sheet/PESD1V0R1BCSF_SDS.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15903,7 +15977,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.1 pF RF-port ESD protection; placed before the input DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -16013,7 +16087,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -16153,7 +16227,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16274,7 +16348,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16395,7 +16469,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16745,7 +16819,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adf4360-1.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16757,7 +16831,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Fixed 2.400 GHz integer-N second LO: 100 MHz/R20, P16, B30, A0"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17516,7 +17590,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_RESET_CT local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17757,7 +17831,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ANA_NR_SS local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17878,7 +17952,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18120,7 +18194,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RP_XOUT local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18241,7 +18315,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -18381,7 +18455,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_VREF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18521,7 +18595,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF4360-1 CN compensation capacitor to VVCO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18641,7 +18715,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF_CPOUT local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18870,7 +18944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cdclvc1104.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18882,7 +18956,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low-additive-jitter 1:4 LVCMOS fanout; one output intentionally unused"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19166,6 +19240,7 @@
 			(size 1.475 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 272 "unconnected-(U42-Y3-Pad7)")
 			(uuid "33b51319-d19c-4d90-8a38-43db9c81909b")
 		)
 		(pad "8" smd roundrect
@@ -19231,7 +19306,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MAG_CT4 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19592,7 +19667,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VREF2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19833,7 +19908,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_REFB local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -19961,7 +20036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19974,7 +20049,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Cold-start supervisor for FPGA_VCCIO1_3V3; open-drain CORE_EN"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20130,6 +20205,7 @@
 			(size 0.28 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 262 "unconnected-(U6-CT-Pad5)")
 			(uuid "055c6d73-232b-4878-89c3-074aa55b95d1")
 		)
 		(pad "6" smd roundrect
@@ -20195,7 +20271,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF_LF1 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20316,7 +20392,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF4360-1 RF-output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20690,7 +20766,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20817,7 +20893,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/short-data-sheet/PESD1V0R1BCSF_SDS.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20829,7 +20905,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.1 pF RF-port ESD protection; placed before the input DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -21060,7 +21136,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21181,7 +21257,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LT_INPUT_SE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21304,7 +21380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/732511153_sd.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21317,7 +21393,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dedicated sub-band port removes a lossy/expensive 10 GHz input switch"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21729,7 +21805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/732511153_sd.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21742,7 +21818,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dedicated sub-band port removes a lossy/expensive 10 GHz input switch"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22286,7 +22362,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADL_RF_UNUSED local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22767,7 +22843,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22888,7 +22964,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX2592 RF-output DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -23022,7 +23098,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23143,7 +23219,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23264,7 +23340,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23372,7 +23448,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.johansontechnology.com/docs/4500/Balun-2450BL15B0200001E.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -23384,7 +23460,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Active 2.4-2.5 GHz 50-to-200 ohm balun; center-tap DC feed biases the ADL5801 IF outputs"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -23479,6 +23555,7 @@
 			(size 0.35 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2)
+			(net 263 "unconnected-(T50-NC-Pad6)")
 			(uuid "064b0050-c2f2-44f2-94a0-10ec9dbc6842")
 		)
 		(embedded_fonts no)
@@ -23646,7 +23723,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MAG_CT3 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23888,7 +23965,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Murata 30R@100MHz, 5mOhm maximum DCR after test; 0.5A core allocation, total distribution drop at most 10mV"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24008,7 +24085,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24130,7 +24207,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/short-data-sheet/PESD1V0R1BCSF_SDS.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24142,7 +24219,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.1 pF RF-port ESD protection; placed before the input DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24252,7 +24329,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "AD9215 Figure 36 direct reference bypass; place at pins 25 and 26"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24512,7 +24589,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24633,7 +24710,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF4001 input DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24767,7 +24844,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Second GRF2013 output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24901,7 +24978,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_AUX_2V5 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -25029,7 +25106,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25042,7 +25119,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Cold-start supervisor for PHY_AVDDL_1V2; open-drain PHY_RESET_N"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25264,7 +25341,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_XI local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25385,7 +25462,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25747,7 +25824,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25856,7 +25933,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.winbond.com/hq/support/documentation/downloadV2022.jsp?__locale=en&xmlPath=/support/resources/.content/item/DA00-W25Q16JV_1.html&level=1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25868,7 +25945,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "16 Mbit QSPI boot flash"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26147,7 +26224,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26388,7 +26465,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26750,7 +26827,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27005,7 +27082,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VTUNE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27114,7 +27191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27127,7 +27204,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Cold-start supervisor for FPGA_VCCIO0_3V3; open-drain CORE_EN"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27283,6 +27360,7 @@
 			(size 0.28 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 321 "unconnected-(U5-CT-Pad5)")
 			(uuid "dfe9a710-d11f-4e0a-bb7e-179acd49c07d")
 		)
 		(pad "6" smd roundrect
@@ -27348,7 +27426,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27590,7 +27668,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADF4360-1 RF-output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27724,7 +27802,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RP_CORE local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28225,7 +28303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sitime.com/support/resource-library/datasheets/sit8209-datasheet"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28237,7 +28315,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 MHz low-jitter 3.3 V reference oscillator; OE is asserted high"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28386,7 +28464,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28507,7 +28585,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28763,7 +28841,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28884,7 +28962,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO0_3V3 local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -29265,7 +29343,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VREG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29494,7 +29572,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://abracon.com/datasheets/ABM8-272-T3.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29506,7 +29584,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "12 MHz, 10 pF load crystal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29645,7 +29723,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -29785,7 +29863,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF4001 output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29919,7 +29997,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LT5560 input AC coupling"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30173,7 +30251,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF2101 6.8_9.2GHz input series match/DC block"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30294,7 +30372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-2500+.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30306,7 +30384,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LTCC low-pass preselector specified DC-2.5 GHz; shared by amplified and passive HF populations"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31073,7 +31151,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Required MPN Murata GRM31CR71A226KE15L; retain at least 5uF effective at 5.25V"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -31315,7 +31393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2013/GRF2013DS.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31327,7 +31405,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2.4 GHz IF gain block using the released data-sheet 5 V/90 mA 0.7-3.8 GHz tune"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31468,7 +31546,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31480,7 +31558,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "500 mA high-PSRR 2.5 V auxiliary LDO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31709,6 +31787,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 308 "unconnected-(U3-NC-Pad4)")
 			(uuid "bd02cf29-9dae-4dd5-a9dc-352ec4f1c152")
 		)
 		(pad "5" smd roundrect
@@ -31761,7 +31840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.johansontechnology.com/docs/4499/Balun-2450BL15B0100001E.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31773,7 +31852,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Active, low-cost 2.4-2.5 GHz 50-to-100 ohm input balun"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31868,6 +31947,7 @@
 			(size 0.35 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2)
+			(net 313 "unconnected-(T70-NC-Pad6)")
 			(uuid "c9b29d02-0cd3-4993-8aa2-8e58d5320147")
 		)
 		(embedded_fonts no)
@@ -31914,7 +31994,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "AD8351 INHI AC coupling"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32022,7 +32102,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32035,7 +32115,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Cold-start supervisor for FPGA_VCCIO2_3V3; open-drain CORE_EN"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32191,6 +32271,7 @@
 			(size 0.28 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 285 "unconnected-(U7-CT-Pad5)")
 			(uuid "62054c89-ff61-40a5-88a5-16bd5bca5b64")
 		)
 		(pad "6" smd roundrect
@@ -32243,7 +32324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/short-data-sheet/PESD1V0R1BCSF_SDS.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -32255,7 +32336,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.1 pF RF-port ESD protection; placed before the input DC block"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -32607,7 +32688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32620,7 +32701,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Cold-start supervisor for FPGA_VCC_1V2; open-drain AUX_EN"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32776,6 +32857,7 @@
 			(size 0.28 0.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 303 "unconnected-(U8-CT-Pad5)")
 			(uuid "a201fcfc-3945-4e9b-ada1-160c9afe74e8")
 		)
 		(pad "6" smd roundrect
@@ -32841,7 +32923,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO2_3V3 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32981,7 +33063,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34060,7 +34142,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34072,7 +34154,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low-capacitance USB ESD protection; paired flow-through pins stay on the connector side of the 27 ohm series resistors"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34335,7 +34417,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RP_CORE local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -34475,7 +34557,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Differential anti-alias ladder shunt capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34582,7 +34664,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.latticesemi.com/view_document?document_id=51662"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34594,7 +34676,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.65 mm pitch CrossLink package; enough I/O for ADC plus RGMII without HDI-only 0.4 mm UMG64"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34647,120 +34729,140 @@
 			(at -2.925 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 270 "unconnected-(U20-DPHY_N_1-PadA1)")
 			(uuid "2c6da5da-93ba-469a-bc1f-dec87052c9d6")
 		)
 		(pad "A2" smd circle
 			(at -2.275 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 316 "unconnected-(U20-DPHY_N_2-PadA2)")
 			(uuid "d7236e18-d239-4489-847f-85aff6e0640c")
 		)
 		(pad "A3" smd circle
 			(at -1.625 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 274 "unconnected-(U20-DPHY_N_3-PadA3)")
 			(uuid "3958da83-a636-4f59-a07e-96b2e63ba33a")
 		)
 		(pad "A4" smd circle
 			(at -0.975 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 287 "unconnected-(U20-DPHY_N_4-PadA4)")
 			(uuid "672ae583-3a2a-450b-9031-71c29ecec5d2")
 		)
 		(pad "A5" smd circle
 			(at -0.325 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 306 "unconnected-(U20-DPHY_N_5-PadA5)")
 			(uuid "ac2df8eb-b27e-498c-81fe-53f6a46d8abf")
 		)
 		(pad "A6" smd circle
 			(at 0.325 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 289 "unconnected-(U20-DPHY_N_6-PadA6)")
 			(uuid "6f7082f2-981e-4e54-9385-973486c67a4b")
 		)
 		(pad "A7" smd circle
 			(at 0.975 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 322 "unconnected-(U20-DPHY_N_7-PadA7)")
 			(uuid "ecd6bcd9-9268-4bc8-9543-ada626553d05")
 		)
 		(pad "A8" smd circle
 			(at 1.625 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 320 "unconnected-(U20-DPHY_N_8-PadA8)")
 			(uuid "dcc0a9cf-a6f9-40dc-af51-81adf0e17169")
 		)
 		(pad "A9" smd circle
 			(at 2.275 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 299 "unconnected-(U20-DPHY_N_9-PadA9)")
 			(uuid "8eafc871-7853-40f1-a2ea-02ebeb70d383")
 		)
 		(pad "A10" smd circle
 			(at 2.925 -2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 293 "unconnected-(U20-DPHY_N_10-PadA10)")
 			(uuid "7aa8a8a4-9cdd-44a2-8602-68f6069a8402")
 		)
 		(pad "B1" smd circle
 			(at -2.925 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 284 "unconnected-(U20-DPHY_P_1-PadB1)")
 			(uuid "5e5522e9-f064-4fbf-8485-98787e698dc4")
 		)
 		(pad "B2" smd circle
 			(at -2.275 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 312 "unconnected-(U20-DPHY_P_2-PadB2)")
 			(uuid "c93ccc5c-ba97-4139-a814-18fd07bc7ba2")
 		)
 		(pad "B3" smd circle
 			(at -1.625 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 276 "unconnected-(U20-DPHY_P_3-PadB3)")
 			(uuid "42009d7d-d88a-4e5f-9f7d-ca8ca57702b7")
 		)
 		(pad "B4" smd circle
 			(at -0.975 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 264 "unconnected-(U20-DPHY_P_4-PadB4)")
 			(uuid "11547617-e910-4e6e-b17c-8feea03710b8")
 		)
 		(pad "B5" smd circle
 			(at -0.325 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 280 "unconnected-(U20-DPHY_P_5-PadB5)")
 			(uuid "4b901c0a-2ae3-4ed1-b6f3-9e38e61db16a")
 		)
 		(pad "B6" smd circle
 			(at 0.325 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 297 "unconnected-(U20-DPHY_P_6-PadB6)")
 			(uuid "856e5caa-ab8a-4fe7-905d-64daed88efe1")
 		)
 		(pad "B7" smd circle
 			(at 0.975 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 314 "unconnected-(U20-DPHY_P_7-PadB7)")
 			(uuid "d2c653ea-96a5-4c38-be2e-daf32d69229a")
 		)
 		(pad "B8" smd circle
 			(at 1.625 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 309 "unconnected-(U20-DPHY_P_8-PadB8)")
 			(uuid "c37adc6e-ef57-40a8-b49b-956f532d1178")
 		)
 		(pad "B9" smd circle
 			(at 2.275 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 317 "unconnected-(U20-DPHY_P_9-PadB9)")
 			(uuid "da17c51a-7e11-459d-86fb-8abe79cc7037")
 		)
 		(pad "B10" smd circle
 			(at 2.925 -2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 298 "unconnected-(U20-DPHY_P_10-PadB10)")
 			(uuid "893b033b-6964-42c4-bb41-d2121cc7e941")
 		)
 		(pad "C1" smd circle
@@ -34799,18 +34901,21 @@
 			(at -2.925 -0.975)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 310 "unconnected-(U20-PB48-PadD1)")
 			(uuid "c54529d0-6354-4562-b3ba-1fd86195dcb5")
 		)
 		(pad "D2" smd circle
 			(at -2.275 -0.975)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 296 "unconnected-(U20-VCCPLL_DPHY1-PadD2)")
 			(uuid "7ddfbd5c-bbce-47ad-97ab-15fbee67baa6")
 		)
 		(pad "D4" smd circle
 			(at -0.975 -0.975)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 267 "unconnected-(U20-VCCA_DPHY1-PadD4)")
 			(uuid "22c8ee34-55ad-42d5-a34e-de44a3037b84")
 		)
 		(pad "D5" smd circle
@@ -34832,6 +34937,7 @@
 			(at 0.975 -0.975)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 319 "unconnected-(U20-VCCPLL_DPHY0-PadD7)")
 			(uuid "dc9d72ba-e50e-42d9-8650-fa7f6703154d")
 		)
 		(pad "D9" smd circle
@@ -34888,6 +34994,7 @@
 			(at 0.975 -0.325)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 288 "unconnected-(U20-VCCA_DPHY0-PadE7)")
 			(uuid "6ac1a08c-90b1-431d-99ee-414942981653")
 		)
 		(pad "E9" smd circle
@@ -35072,6 +35179,7 @@
 			(at -0.975 2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 283 "unconnected-(U20-PB38D-PadJ4)")
 			(uuid "5a7c0293-1775-45a8-9fbe-70e3851a1812")
 		)
 		(pad "J5" smd circle
@@ -35099,12 +35207,14 @@
 			(at 1.625 2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 281 "unconnected-(U20-PB16D-PadJ8)")
 			(uuid "56949fc5-2b4a-4484-a9f7-e66e7fe531d7")
 		)
 		(pad "J9" smd circle
 			(at 2.275 2.275)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 315 "unconnected-(U20-PB6D-PadJ9)")
 			(uuid "d68bb7a9-1121-46b2-b823-19841893b53d")
 		)
 		(pad "J10" smd circle
@@ -35132,6 +35242,7 @@
 			(at -1.625 2.925)
 			(size 0.3 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 294 "unconnected-(U20-PB43C-PadK3)")
 			(uuid "7bcb31d5-5ceb-406c-a189-0c6e7082a979")
 		)
 		(pad "K4" smd circle
@@ -35487,7 +35598,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "KSZ9031 AVDDL isolation required by the hardware design checklist"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35595,7 +35706,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmx2592.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35607,7 +35718,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "20 MHz to 9.8 GHz first LO; both outputs biased per data sheet"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35948,6 +36059,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 266 "unconnected-(U40-NC-Pad5)")
 			(uuid "225aedfc-bfb5-4621-913e-a0282a7dee49")
 		)
 		(pad "6" smd roundrect
@@ -36135,6 +36247,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 324 "unconnected-(U40-NC-Pad28)")
 			(uuid "ef8a9ffe-dbb9-4bec-ab9b-7d7818dcd717")
 		)
 		(pad "29" smd roundrect
@@ -36150,6 +36263,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 265 "unconnected-(U40-NC-Pad30)")
 			(uuid "1466b1b6-9ac5-45f2-9d8e-dfd8134e8511")
 		)
 		(pad "31" smd roundrect
@@ -36166,6 +36280,7 @@
 			(size 0.25 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 268 "unconnected-(U40-NC-Pad32)")
 			(uuid "2619254b-dbd7-4781-aac8-8b2db3cb2f8d")
 		)
 		(pad "33" smd roundrect
@@ -36471,7 +36586,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2101/GRF2101DS.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36483,7 +36598,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "6.8_9.2GHz manufacturer-characterized GRF2101 match; inactive branch is disabled"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36635,7 +36750,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36756,7 +36871,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MAG_CT2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36877,7 +36992,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37118,7 +37233,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADL_VSET local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37239,7 +37354,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF2013 output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37373,7 +37488,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADL_DETO local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37494,7 +37609,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO2_3V3 local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -37862,7 +37977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv62569.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37874,7 +37989,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2 A synchronous 1.2 V core buck"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38335,7 +38450,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/732511153_sd.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38348,7 +38463,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 MHz-2.5 GHz amplified input; optional passive HF population extends coverage to 10 MHz"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38892,7 +39007,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39374,7 +39489,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX2592 RF-output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39508,7 +39623,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_PLL_1V2 local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -39768,7 +39883,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_HD_LNA_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40023,7 +40138,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -40163,7 +40278,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40284,7 +40399,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40525,7 +40640,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40886,7 +41001,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "HF option only: fit R153/R156, omit C208/C210, disable U50. Passive 10 MHz-2.5 GHz coverage trades LNA gain/noise performance for bandwidth. Both endpoint links are omitted in the standard amplified population."
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -41006,7 +41121,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "VIN_FUSED local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41127,7 +41242,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41248,7 +41363,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF2101 8.0_10GHz input series match/DC block"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -41382,7 +41497,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PE4312 pin 1 damping and maximum-attenuation power-up strap"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41502,7 +41617,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -41642,7 +41757,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_PLL_1V2 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -41902,7 +42017,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Regulated 5 V input, 3 A minimum; never connect ESC battery here"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -42157,7 +42272,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Second D-port GRF2101 8-10 GHz input series match"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -42278,7 +42393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2101/GRF2101DS.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42290,7 +42405,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8.0_10GHz manufacturer-characterized GRF2101 match; inactive branch is disabled"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42683,7 +42798,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43058,7 +43173,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_PLL_1V2 local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -43320,7 +43435,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv62569.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43332,7 +43447,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2 A synchronous 3.3 V digital buck"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43615,7 +43730,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smaj5-0a.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43628,7 +43743,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400 W, 5 V unidirectional input TVS in the matching SMA package"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43988,7 +44103,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PE4312 RF2 DC block; guarantees the required 0 VDC RF-port condition"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44122,7 +44237,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -44382,7 +44497,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PE4312 pin 3 package-resonance damping; place at the device"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44743,7 +44858,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PE4312 RF1 DC block; guarantees the required 0 VDC RF-port condition"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44984,7 +45099,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/4001/GRF4001DS.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -44996,7 +45111,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2.3_4.2GHz internally matched broadband low-noise branch, 3.3 V/45 mA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -45149,7 +45264,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX2592 RF-output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45283,7 +45398,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VBIAS2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45392,7 +45507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.psemi.com/pdf/datasheets/pe4312ds.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45404,7 +45519,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Active 1 MHz-4 GHz, 0.5 dB-step, 31.5 dB serial DSA; powers up at maximum attenuation"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45954,7 +46069,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Differential anti-alias ladder shunt capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46574,7 +46689,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46695,7 +46810,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO0_3V3 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -46823,7 +46938,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/en/products/adl5801.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46835,7 +46950,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low-band first mixer; differential 2.42625 GHz IF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47285,6 +47400,7 @@
 			(size 0.25 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 277 "unconnected-(U51-NC-Pad22)")
 			(uuid "444334c3-1b9e-426c-9e73-705057775eb2")
 		)
 		(pad "23" smd roundrect
@@ -47476,7 +47592,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -47616,7 +47732,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LTC5548 single-ended LO-input DC block"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -47750,7 +47866,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47991,7 +48107,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Required MPN Murata GRM32ER71A476KE15L; X7R temperature rating for analog regulator region"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48251,7 +48367,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_HC_LNA_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48734,7 +48850,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/4001/GRF4001DS.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48746,7 +48862,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Internally matched 0.1-6 GHz LNA; 3.3 V/45 mA cost-first low-noise stage"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48899,7 +49015,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49140,7 +49256,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF4001 output DC block"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49262,7 +49378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/1050170001_sd.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49275,7 +49391,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB data/control only; main board power is J1"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49479,6 +49595,7 @@
 			(at 0.65 -1.4625)
 			(size 0.4 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 304 "unconnected-(J10-ID-Pad4)")
 			(uuid "a550f6bb-1715-4911-b548-94aa6e148662")
 		)
 		(pad "5" smd rect
@@ -49612,7 +49729,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49733,7 +49850,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "GRF4001 2.3_4.2GHz input series match/DC block"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -49987,7 +50104,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO1_3V3 local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -50127,7 +50244,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDH_3V3 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -50267,7 +50384,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50388,7 +50505,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VARAC local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50509,7 +50626,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50644,7 +50761,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50765,7 +50882,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_LOW_LNA_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50888,7 +51005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/732511153_sd.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50901,7 +51018,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dedicated sub-band port removes a lossy/expensive 10 GHz input switch"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51325,7 +51442,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -51446,7 +51563,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -51843,6 +51960,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net 295 "unconnected-(J11-Pin_6-Pad6)")
 			(uuid "7d6bcae5-1ff1-4edc-afd7-f654746c29a7")
 		)
 		(pad "7" thru_hole circle
@@ -51851,6 +51969,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net 301 "unconnected-(J11-Pin_7-Pad7)")
 			(uuid "9ead9aa3-b0d4-4b87-9ab5-8bd58b818718")
 		)
 		(pad "8" thru_hole circle
@@ -51859,6 +51978,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net 300 "unconnected-(J11-Pin_8-Pad8)")
 			(uuid "9612963d-ddc6-425a-a64b-c412ab282a4e")
 		)
 		(pad "9" thru_hole circle
@@ -52043,7 +52163,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/en/products/ad8351.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52055,7 +52175,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low-distortion differential ADC driver; gain set for AD9215 full scale"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52457,7 +52577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.guerrilla-rf.com/includes/prodFiles/2101/GRF2101%20%208000-10000%20MHz.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -52469,7 +52589,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Second 8-10 GHz D-port LNA; improves top-band NF at minimal BOM cost"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -52861,7 +52981,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX_VREG_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52982,7 +53102,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "KSZ9031 AVDDH isolation required by the hardware design checklist"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -53102,7 +53222,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "AD9215 Figure 36 direct REFT-to-REFB bulk reference capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -53242,7 +53362,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_AVDDH_3V3 local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -53382,7 +53502,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -53642,7 +53762,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54017,7 +54137,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -54145,7 +54265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a83a.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54157,7 +54277,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2 A low-noise analog LDO adjusted to 3.224 V; 1 A thermal design envelope at 50 C; +3V3_ANA legacy net name, 25 mV distribution/ripple budget"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54437,6 +54557,7 @@
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 302 "unconnected-(U4-SNS-Pad2)")
 			(uuid "9fa160ef-f93b-4fe3-8047-5fb3c6c0339d")
 		)
 		(pad "3" smd roundrect
@@ -54452,6 +54573,7 @@
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 278 "unconnected-(U4-PG-Pad4)")
 			(uuid "459a5b2c-7aa0-4bbb-a9fb-c3eb049996cb")
 		)
 		(pad "5" smd roundrect
@@ -54459,6 +54581,7 @@
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 311 "unconnected-(U4-50mV-Pad5)")
 			(uuid "c7f42c04-d19c-4dd8-8191-f701c62cacf6")
 		)
 		(pad "6" smd roundrect
@@ -54466,6 +54589,7 @@
 			(size 0.35 1.025)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 292 "unconnected-(U4-100mV-Pad6)")
 			(uuid "7a20c3dc-ba5a-4bb2-b97f-96a41c3fe78b")
 		)
 		(pad "7" smd roundrect
@@ -54473,6 +54597,7 @@
 			(size 0.35 1.025)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 290 "unconnected-(U4-200mV-Pad7)")
 			(uuid "75e1d2d6-ac4d-4f85-8816-3f197f7bd881")
 		)
 		(pad "8" smd roundrect
@@ -54489,6 +54614,7 @@
 			(size 0.35 1.025)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 286 "unconnected-(U4-400mV-Pad9)")
 			(uuid "62ad4195-c8fb-4e0b-8713-4b00737ede5c")
 		)
 		(pad "10" smd roundrect
@@ -54496,6 +54622,7 @@
 			(size 0.35 1.025)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 279 "unconnected-(U4-800mV-Pad10)")
 			(uuid "4a731bcb-0c45-461e-8143-fbf89b9aaf28")
 		)
 		(pad "11" smd roundrect
@@ -54503,6 +54630,7 @@
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net 269 "unconnected-(U4-1.6V-Pad11)")
 			(uuid "2875c6b3-423a-4d31-aad8-cb25a3e9c0be")
 		)
 		(pad "12" smd roundrect
@@ -54751,7 +54879,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54859,7 +54987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ecsxtal.com/store/pdf/ECX-32.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54871,7 +54999,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "25 MHz, 20 pF, 40 ohm maximum-ESR PHY crystal"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54998,7 +55126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/732511153_sd.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55011,7 +55139,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dedicated sub-band port removes a lossy/expensive 10 GHz input switch"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55435,7 +55563,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LMX2592 reference-input AC coupling"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55542,7 +55670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/5548f.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55554,7 +55682,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2-14 GHz high-linearity first mixer, X2 disabled"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55757,7 +55885,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RF_HD_LNA2_IN local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55892,7 +56020,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -56032,7 +56160,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ADC_VREF local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -56172,7 +56300,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -56293,7 +56421,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -56414,7 +56542,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -56554,7 +56682,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCCIO2_3V3 local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -56694,7 +56822,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_RF local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -56815,7 +56943,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_ANA local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -57177,7 +57305,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Required MPN Murata GRM32ER71A476KE15L; paired with C346 for at least 25uF effective output bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -57298,7 +57426,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RP_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -57438,7 +57566,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PHY_XO local bypass"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -57559,7 +57687,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+1V2_CORE local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58180,7 +58308,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FPGA_VCC_1V2 local bypass"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58320,7 +58448,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3V3_DIG local bypass"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -116459,14 +116587,6 @@
 		(uuid "239d4483-106a-436a-bebf-457a444729d5")
 	)
 	(segment
-		(start 54.715 71.725)
-		(end 54.77 71.67)
-		(width 0.1)
-		(layer "F.Cu")
-		(net 146)
-		(uuid "2455323b-c123-45eb-b8c2-67bf13d9524d")
-	)
-	(segment
 		(start 68.677412 75.639018)
 		(end 68.662455 75.671093)
 		(width 0.15)
@@ -116595,36 +116715,12 @@
 		(uuid "b864909f-e7fe-4560-a17f-5c1d64316580")
 	)
 	(segment
-		(start 68.757412 75.559018)
-		(end 68.677412 75.639018)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 146)
-		(uuid "b9ee9f20-94b6-4533-a753-6b5b8f28f932")
-	)
-	(segment
-		(start 68.757412 75.399018)
-		(end 68.757412 75.559018)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 146)
-		(uuid "bcd3d04a-7bd9-4736-9510-5dfecfbe5a55")
-	)
-	(segment
 		(start 54.22 73.16)
 		(end 54.22 72.93)
 		(width 0.1)
 		(layer "F.Cu")
 		(net 146)
 		(uuid "cd5e9647-161c-40c2-8493-d6b4d196505e")
-	)
-	(segment
-		(start 68.837412 75.319018)
-		(end 68.757412 75.399018)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 146)
-		(uuid "cf228f8c-5253-41fd-9630-c98a6bb5bbba")
 	)
 	(segment
 		(start 55.199 72.209)
@@ -148307,22 +148403,6 @@
 		(uuid "3652a671-efed-407d-8b4e-3f5063330f00")
 	)
 	(segment
-		(start 28.991933 87.373368)
-		(end 28.991933 87.453368)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 234)
-		(uuid "38ccf83a-1e69-4237-9ce6-9498d4b0c43b")
-	)
-	(segment
-		(start 29.071933 87.613368)
-		(end 29.151933 87.693368)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 234)
-		(uuid "3a9d86a9-cf95-4003-8edd-a42e13af3d06")
-	)
-	(segment
 		(start 27.391933 83.853368)
 		(end 27.391933 83.933368)
 		(width 0.15)
@@ -148563,14 +148643,6 @@
 		(uuid "a894da0b-d387-42f5-a989-2a2694a187bc")
 	)
 	(segment
-		(start 29.071933 87.533368)
-		(end 29.071933 87.613368)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 234)
-		(uuid "b200d792-bc03-406e-a635-44d1b1383852")
-	)
-	(segment
 		(start 29.391933 88.253368)
 		(end 29.391933 88.333368)
 		(width 0.15)
@@ -148689,14 +148761,6 @@
 		(layer "F.Cu")
 		(net 234)
 		(uuid "f00fe3cb-2609-412b-a8b0-d02d453f258d")
-	)
-	(segment
-		(start 28.991933 87.453368)
-		(end 29.071933 87.533368)
-		(width 0.15)
-		(layer "F.Cu")
-		(net 234)
-		(uuid "f58215c7-acbd-4877-9db5-e1cfdc3320b0")
 	)
 	(segment
 		(start 29.151933 87.773368)
@@ -155963,28 +156027,12 @@
 		(uuid "0ca222ea-2d1c-4da6-b559-2e5ddf1a21e1")
 	)
 	(segment
-		(start 15.264495 84.423392)
-		(end 15.504495 84.423392)
-		(width 0.15)
-		(layer "B.Cu")
-		(net 251)
-		(uuid "13993139-6531-4905-9237-9d497a6f00f5")
-	)
-	(segment
 		(start 35.778765 73.017312)
 		(end 35.698765 73.097312)
 		(width 0.15)
 		(layer "B.Cu")
 		(net 251)
 		(uuid "13aa9034-e0e1-4909-b8e1-514b0b00e74f")
-	)
-	(segment
-		(start 15.184495 84.503392)
-		(end 15.264495 84.423392)
-		(width 0.15)
-		(layer "B.Cu")
-		(net 251)
-		(uuid "1d182d1f-5f75-4cff-89b1-bba85a95a121")
 	)
 	(segment
 		(start 17.938765 83.017312)
@@ -156177,14 +156225,6 @@
 		(layer "B.Cu")
 		(net 251)
 		(uuid "613d900b-87f5-4020-baba-cf77f511bb1c")
-	)
-	(segment
-		(start 15.504495 84.423392)
-		(end 15.664495 84.263392)
-		(width 0.15)
-		(layer "B.Cu")
-		(net 251)
-		(uuid "6607b84e-12d5-410e-a8be-513f960bce6e")
 	)
 	(segment
 		(start 18.658765 82.697312)
@@ -158449,14 +158489,6 @@
 		(layer "B.Cu")
 		(net 253)
 		(uuid "f67bdd74-82c8-436f-bcbb-b0089ac08ea6")
-	)
-	(segment
-		(start 9.44 77.845765)
-		(end 9.535064 77.879208)
-		(width 0.15)
-		(layer "B.Cu")
-		(net 253)
-		(uuid "f787b1f4-2916-4b21-8a95-69d049250542")
 	)
 	(segment
 		(start 17.298765 72.317312)
