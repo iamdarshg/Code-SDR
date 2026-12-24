@@ -1,5 +1,7 @@
 # Code-SDR EM/RF Validation Report (V2 hardware + dev-board)
 
+> **Historical snapshot (clarified 2026-12-24/25):** This report describes the pinned 2026-10-30 repository revisions below, not later `main`. Its board dimensions, DRC counts and other measurements remain historical. For the independently reviewed later Code-SDR PCB at `07a7f6a3fb72279057793fa20ba948817ed3b6b6`, see [PCBWay release gate ledger](../pcbway-release-gate-ledger.md); it is not fabrication signoff.
+
 **Evidence area:** `C:\Users\Darsh Gupta\engineering-portfolio-audit\evidence\code-sdr-em`
 **Date:** 2026-10-30
 **Engine:** 5n7/kimi-k3 (engineering validation subagent)
