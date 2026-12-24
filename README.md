@@ -1638,4 +1638,4 @@ wideband-sdr/
 **Current Version**: 2.0 (FPGA Enhanced)
 **Last Updated**: November 25, 2025
 **Repository**: https://github.com/iamdarshg/Code-SDR.git
-**Status**: Production Ready (95% Complete)
+**Status**: In development; hardware release on hold. See the [release gate ledger](docs/pcbway-release-gate-ledger.md).
