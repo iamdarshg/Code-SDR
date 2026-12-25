@@ -1,0 +1,122 @@
+{
+  "boardSha": "7689FD9C7D341951192A74FB06EEDE7AE0B15D77710EB9A73B6050516512697F",
+  "reportSha": "8E5146783E6F87C624D4642F7A6D4F3E9CF0F032F64AD4022AD9BF0197E92D39",
+  "candidateCount": 6,
+  "selectedRemovalIds": [],
+  "nativeGraph": [
+    {
+      "id": "90cfdb39-47d7-451a-9363-7b2b60759434",
+      "net": "PHY_AVDDH_3V3",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "d398fec3-55d9-4e3c-9cbb-82ce022c16ae",
+          "class": "PCB_VIA"
+        },
+        {
+          "id": "85451eff-f76a-4e14-be1c-feb2f69a86e4",
+          "class": "PCB_TRACK"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    },
+    {
+      "id": "39e67887-0031-4fb2-b7fe-ba59899832cc",
+      "net": "PHY_AVDDH_3V3",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "73a3589f-5506-458d-9dc4-1e7130ab63fa",
+          "class": "PCB_VIA"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    },
+    {
+      "id": "09a0ec32-e25d-4111-9a14-1c5cdbff4cdc",
+      "net": "PHY_AVDDL_1V2",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "5b6b990a-a3b5-4c0e-a348-739c8dda17a5",
+          "class": "PCB_VIA"
+        },
+        {
+          "id": "d1f9ace6-2cc8-4015-a207-986a413f9642",
+          "class": "PCB_TRACK"
+        },
+        {
+          "id": "fc0669b7-87ec-4de0-8a1a-4374125a963e",
+          "class": "PCB_TRACK"
+        },
+        {
+          "id": "c506621e-95ee-4740-aa6a-0dd7a69dbc3c",
+          "class": "PCB_TRACK"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    },
+    {
+      "id": "c39ae3ec-0477-458d-91a2-d9dfcf1edbaf",
+      "net": "PHY_AVDDL_1V2",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "218a02fc-9b1d-44b0-b2a7-0fa6d53dcdf3",
+          "class": "PCB_TRACK"
+        },
+        {
+          "id": "51860713-3e13-4990-92f8-c9c3a09430fc",
+          "class": "PCB_TRACK"
+        },
+        {
+          "id": "a8ee2bad-348e-4d62-840c-b5774d076388",
+          "class": "PCB_TRACK"
+        },
+        {
+          "id": "e151516b-7e58-4448-a5cd-9f9cb387f841",
+          "class": "PCB_TRACK"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    },
+    {
+      "id": "c5b5668e-9744-4486-9f4a-6e965d3dd095",
+      "net": "PHY_AVDDL_1V2",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "e89d6fbd-1f88-4cac-b24c-57c87b884a88",
+          "class": "PCB_VIA"
+        },
+        {
+          "id": "e3413c6f-cf68-4860-b14e-0ad500494aef",
+          "class": "PCB_TRACK"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    },
+    {
+      "id": "f83cd18c-70a6-49f3-961f-d655d806965e",
+      "net": "PHY_AVDDL_1V2",
+      "directNativeTrackOrViaNeighbors": [
+        {
+          "id": "9cf92584-1b89-4ba7-9808-1cea95f85148",
+          "class": "PCB_VIA"
+        }
+      ],
+      "directPads": [],
+      "disconnectedRemnantProven": false,
+      "reason": "native same-net adjacency exists; no independent proof of intentional branch redundancy"
+    }
+  ],
+  "gate": "HOLD: no proven isolated remnant; keep existing copper",
+  "scope": "two ordinary PHY power rail classes only",
+  "canonicalChanges": false,
+  "solverRerun": false
+}

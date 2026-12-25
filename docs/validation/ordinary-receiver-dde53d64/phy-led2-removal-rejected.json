@@ -1,0 +1,87 @@
+{
+  "branch_scope": "PHY_LED2 only; in-memory removal check; no save, no via edits",
+  "branches": [
+    {
+      "tracks": [
+        "32221e29-fb39-45c0-8561-0ab51ac9b154",
+        "c46c2690-89cf-4fcd-acb2-cc2644a0c5cb",
+        "6f584c22-8d21-4e28-aa1b-61147aca683f"
+      ],
+      "terminal_via": "98a6c755-e3c3-4692-8590-a222186f5846",
+      "external_track_connections": [
+        "98a6c755-e3c3-4692-8590-a222186f5846"
+      ],
+      "via_connected_tracks": [
+        {
+          "uuid": "6f584c22-8d21-4e28-aa1b-61147aca683f",
+          "layer": "F.Cu"
+        },
+        {
+          "uuid": "19564c86-7be2-452a-a663-a39415e30f11",
+          "layer": "B.Cu"
+        },
+        {
+          "uuid": "a438c582-cdb2-49d9-ae93-845c337d76cb",
+          "layer": "B.Cu"
+        }
+      ],
+      "via_connected_layer_before": {
+        "F.Cu": true,
+        "B.Cu": true
+      },
+      "via_connected_layer_after_in_memory": {
+        "F.Cu": false,
+        "B.Cu": true
+      }
+    },
+    {
+      "tracks": [
+        "be14fde9-5bf9-41d5-bcc3-f2c79238785e",
+        "38d26387-10af-4885-ae42-2b2d4d035968",
+        "a70d2ef3-df16-4984-ba6f-dfa69de81ced",
+        "ecfd8f98-2d23-4764-97d7-5e8fc579709a",
+        "9164dab4-f069-40c2-8ce2-6c32dc195b6c",
+        "9b6351ce-0606-4413-b0de-64ae2b10c9b0"
+      ],
+      "terminal_via": "4a9565dc-c2ee-4425-97bb-a39fb9318b2d",
+      "external_track_connections": [
+        "4a9565dc-c2ee-4425-97bb-a39fb9318b2d"
+      ],
+      "via_connected_tracks": [
+        {
+          "uuid": "9b6351ce-0606-4413-b0de-64ae2b10c9b0",
+          "layer": "F.Cu"
+        },
+        {
+          "uuid": "a70d2ef3-df16-4984-ba6f-dfa69de81ced",
+          "layer": "F.Cu"
+        },
+        {
+          "uuid": "ecfd8f98-2d23-4764-97d7-5e8fc579709a",
+          "layer": "F.Cu"
+        },
+        {
+          "uuid": "38a90d49-2a20-4179-b20e-f9236af422fe",
+          "layer": "B.Cu"
+        },
+        {
+          "uuid": "9164dab4-f069-40c2-8ce2-6c32dc195b6c",
+          "layer": "F.Cu"
+        },
+        {
+          "uuid": "dfb650cd-0588-4752-a6e0-b7551466fbe3",
+          "layer": "B.Cu"
+        }
+      ],
+      "via_connected_layer_before": {
+        "F.Cu": true,
+        "B.Cu": true
+      },
+      "via_connected_layer_after_in_memory": {
+        "F.Cu": false,
+        "B.Cu": true
+      }
+    }
+  ],
+  "opens_after_in_memory": 0
+}

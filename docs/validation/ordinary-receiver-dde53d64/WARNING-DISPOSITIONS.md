@@ -1,0 +1,7 @@
+# Exact ordinary warning dispositions and archived evidence boundary
+
+The current board still has 0 reported opens, 0 errors and 410 warnings (layout-only; no release approval). Ordinary PHY_LED2 two-segment removal only moved warnings. Removing the full two leaf branches in memory would cause two preexisting via endpoint regressions, so both remain; the candidate was rejected. Six ordinary PHY power track warnings involve existing same-net connections with no proven redundant disconnected object; keep unchanged. No credit or waiver.
+
+Four exact ordinary Ethernet library warnings (U30/J30/C345/C157): verified identifiers and pad geometry match their installed corresponding libraries, but physical front silkscreen graphics differ and references are hidden; no verified alternative assembly drawing. Retain these warnings, not a path typo, not documentation-only. PCBWay [assembly guide](https://www.pcbway.com/smt_ordering_guide.html) permits separate assembly drawings where applicable; actual reference/orientation clarity remains unverified.
+
+Historical RF archived PCB structural identity audit confirms non-fill physical layout differences: 12 prior track objects absent and 64 pad-net child records changed. Remaining track geometry, vias and generated zone polygons matched; current board is not just a zone-fill or metadata-only revision. Historical assessment remains unbound to exact current layout and is not a full-wave or measured qualification. No new technical test or release approval.

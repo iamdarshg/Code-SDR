@@ -1,0 +1,138 @@
+{
+  "commit": "2f7f96c391c4ecbf73191edb94b5b62a1e340761",
+  "boardBlob": "074fac3dee4c917d3f8e32b532900c0365ff78e6",
+  "boardSHA": "7689FD9C7D341951192A74FB06EEDE7AE0B15D77710EB9A73B6050516512697F",
+  "rows": [
+    {
+      "reference": "U30",
+      "libraryOnlyObjects": [
+        {
+          "layer": "F.Silkscreen",
+          "class": "PCB_SHAPE",
+          "shapeCode": "0",
+          "count": 8
+        },
+        {
+          "layer": "F.Silkscreen",
+          "class": "PCB_SHAPE",
+          "shapeCode": "4",
+          "count": 1
+        },
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "shapeCode": "None",
+          "count": 1
+        }
+      ],
+      "boardOnlyObjects": [
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "text": "${REFERENCE}"
+        }
+      ],
+      "silkscreenShapeCountMissing": 9,
+      "referenceVisible": false,
+      "padGeometryEqual": true,
+      "disposition": "HOLD: actual fabrication silk geometry absent; independent assembly marking/visual proof unavailable",
+      "noWaiver": true
+    },
+    {
+      "reference": "J30",
+      "libraryOnlyObjects": [
+        {
+          "layer": "F.Silkscreen",
+          "class": "PCB_SHAPE",
+          "shapeCode": "0",
+          "count": 9
+        },
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "shapeCode": "None",
+          "count": 1
+        }
+      ],
+      "boardOnlyObjects": [
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "text": "${REFERENCE}"
+        }
+      ],
+      "silkscreenShapeCountMissing": 9,
+      "referenceVisible": false,
+      "padGeometryEqual": true,
+      "disposition": "HOLD: actual fabrication silk geometry absent; independent assembly marking/visual proof unavailable",
+      "noWaiver": true
+    },
+    {
+      "reference": "C345",
+      "libraryOnlyObjects": [
+        {
+          "layer": "F.Silkscreen",
+          "class": "PCB_SHAPE",
+          "shapeCode": "0",
+          "count": 2
+        },
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "shapeCode": "None",
+          "count": 1
+        }
+      ],
+      "boardOnlyObjects": [
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "text": "${REFERENCE}"
+        }
+      ],
+      "silkscreenShapeCountMissing": 2,
+      "referenceVisible": false,
+      "padGeometryEqual": true,
+      "disposition": "HOLD: actual fabrication silk geometry absent; independent assembly marking/visual proof unavailable",
+      "noWaiver": true
+    },
+    {
+      "reference": "C157",
+      "libraryOnlyObjects": [
+        {
+          "layer": "F.Silkscreen",
+          "class": "PCB_SHAPE",
+          "shapeCode": "0",
+          "count": 2
+        },
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "shapeCode": "None",
+          "count": 1
+        }
+      ],
+      "boardOnlyObjects": [
+        {
+          "layer": "F.Fab",
+          "class": "PCB_TEXT",
+          "text": "${REFERENCE}"
+        }
+      ],
+      "silkscreenShapeCountMissing": 2,
+      "referenceVisible": false,
+      "padGeometryEqual": true,
+      "disposition": "HOLD: actual fabrication silk geometry absent; independent assembly marking/visual proof unavailable",
+      "noWaiver": true
+    }
+  ],
+  "sources": [
+    "https://www.pcbway.com/smt_ordering_guide.html",
+    "https://www.pcbway.com/helpcenter/pcb_assembly_ordering/What_files_are_requested_for_assembly_production_.html",
+    "https://www.pcbway.com/helpcenter/ordering_parameter_instruction/What_is_Silkscreen_.html"
+  ],
+  "assemblyAlternativeVerified": false,
+  "boardChanged": false,
+  "rulesChanged": false,
+  "creditedWarnings": 0
+}
