@@ -1,0 +1,7 @@
+  CRC-32 canonical vector ("123456789") = CBF43926 OK
+=== v2_eth_mac_tx_tb ===
+  200 frames verified, 305200 wire bytes, 0 errors
+  wire throughput   = 991.6 Mbps
+  payload throughput= 974.7 Mbps  (LEN=1500)
+PASS: v2_eth_mac_tx (framing, FCS, IFG, throughput)
+verilog/v2_eth_mac_tx_tb.v:204: $finish called at 2462388000 (1ps)

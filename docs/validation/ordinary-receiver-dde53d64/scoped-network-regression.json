@@ -1,0 +1,40 @@
+{
+  "scope": "synthetic generic Ethernet MAC and UDP framing only, no radio/control/top/raw/DSP/board validation",
+  "source_head": "dde53d64ce146ad485cc2e3759b5331175ac38b6",
+  "board_sha": "7689FD9C7D341951192A74FB06EEDE7AE0B15D77710EB9A73B6050516512697F",
+  "sources": {
+    "tb_utils.vh": "4dcc4933d47ce69fe102091caef676eee2d1cc273f96597afa342ef7b75639d0",
+    "v2_eth_mac_tx.v": "555d0d0b0368536d21e3484092380fcfbcf9b0d4ad1837f6c163e56547b4792e",
+    "v2_eth_mac_tx_tb.v": "da34d601039fd86d2dabff182e03fbb8488ef4e332b29b8ccf9f029699dcf262",
+    "v2_udp_ip_tx.v": "704728a31c1251a9a25d2cdacc44a9162039c5bd9a294b4439dc0f15410fd830",
+    "v2_udp_ip_tx_tb.v": "d96c64c96721bfd54aad8bf1627ec45bef7698c9cec010dea19db36da579ef4f"
+  },
+  "first_receipt_sha": "E158EEA1FE4AE3C55BCC660042F8E582FBA61F50834DF89395CCD57FE0DDD46B",
+  "independent_receipt_sha": "EB4EDDCBA220B2108AAF935368EFDEF5A497E680A70E77784E1A5D2AEFB49DF0",
+  "tests": {
+    "v2_eth_mac_tx_tb": {
+      "first_compile_exit": 0,
+      "first_run_exit": 0,
+      "replay_compile_exit": 0,
+      "replay_run_exit": 0,
+      "byte_identical_run_log_sha": "e5dce4373f1c0f8ee822577b68bbd7666dae6b7a29f92acc7ee74c6f4deeb463",
+      "first_binary_sha": "338ab8dd0e4ccaa53245332397e0679d90af04f919c7bd071a65bb7169240104",
+      "replay_binary_sha": "73faea22cef43bef5feb350d1873c8bffca9d1eef90e867529a7f355d464f45f",
+      "first_seconds": 27.64,
+      "replay_seconds": 28.328,
+      "pass": true
+    },
+    "v2_udp_ip_tx_tb": {
+      "first_compile_exit": 0,
+      "first_run_exit": 0,
+      "replay_compile_exit": 0,
+      "replay_run_exit": 0,
+      "byte_identical_run_log_sha": "2cafc505f38b33ddb8db07183cb10532bb1671e55d1d33f8237af53e2ac10f73",
+      "first_binary_sha": "5f092c6d23219880c71bf26982b1899318c5dc3774f64c446aeccf48069f09f7",
+      "replay_binary_sha": "4d3c445e222c8454e99c71f5e51371c2f2cbf3d96ce7d66fc2a8da3b6b0df6ce",
+      "first_seconds": 32.156,
+      "replay_seconds": 33.016,
+      "pass": true
+    }
+  }
+}

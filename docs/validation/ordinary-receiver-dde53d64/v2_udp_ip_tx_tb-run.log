@@ -1,0 +1,6 @@
+=== v2_udp_ip_tx_tb ===
+  200 frames verified (IP hdr + exact checksum + UDP + payload + FCS)
+  wire throughput    = 991.6 Mbps
+  UDP payload rate   = 956.5 Mbps
+PASS: v2_udp_ip_tx (IPv4/UDP framing, checksum, throughput)
+verilog/v2_udp_ip_tx_tb.v:219: $finish called at 2462396000 (1ps)

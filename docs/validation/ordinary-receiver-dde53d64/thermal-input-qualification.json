@@ -1,0 +1,80 @@
+{
+  "commit": "dde53d64ce146ad485cc2e3759b5331175ac38b6",
+  "boardSHA": "7689FD9C7D341951192A74FB06EEDE7AE0B15D77710EB9A73B6050516512697F",
+  "powerMdSHA": "F3F9ABAE8B6A0F9E34A2B68765CEC5377D4AB10A1D0546991B3969C16172F5E2",
+  "stackupSHA": "3BE9304AA9876C93F83A9A8C509B355F654F95D77C169F15E17B88AE4F1FE815",
+  "scope": "ordinary independent bench receiver interface package data only; not whole-board, RF, transmit, detection or tracking",
+  "exactNativeParts": [
+    {
+      "ref": "U30",
+      "value": "KSZ9031RNXCA",
+      "package": "QFN-48-1EP_7x7mm_P0.5mm_EP3.5x3.5mm_ThermalVias"
+    },
+    {
+      "ref": "U20",
+      "value": "LIF-MD6000-6JMG80I",
+      "package": "LIF-MD6000-6JMG80I"
+    },
+    {
+      "ref": "J10",
+      "value": "USB_B_Micro",
+      "package": "USB_Micro-B_Molex-105017-0001"
+    }
+  ],
+  "identityDiscrepancies": [
+    "Root README FPGA UMG64I vs exact V2 JMG80I",
+    "Root README Ethernet RNXCC vs exact V2 RNXCA"
+  ],
+  "vendor": {
+    "U20": {
+      "package": "ctfBGA80 6.5x6.5mm",
+      "orderingSource": "https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/CrossLink/FPGA-DS-02007-1-5-CrossLink-Family-Data-Sheet.ashx?document_id=51662",
+      "thermalSource": "https://www.latticesemi.com/api/document/download?id=210",
+      "document": "FPGA-TN-02044-6.1 Table4.2 p11",
+      "thetaJACPerW": [
+        47.5,
+        42.4,
+        39.7
+      ],
+      "airflowLFM": [
+        0,
+        200,
+        500
+      ],
+      "thetaJB": 26.6,
+      "thetaJC": 16.8,
+      "status": "vendor package metrics, not actual board or load"
+    },
+    "U30": {
+      "source": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/KSZ9031RNX-Data-Sheet-DS00002117.pdf",
+      "document": "DS00002117K section5.2",
+      "ambientCommercialC": [
+        0,
+        70
+      ],
+      "thetaJA": 36.34,
+      "thetaJC": 9.47,
+      "status": "vendor package metrics, not actual board or load"
+    },
+    "J10": {
+      "source": "https://www.molex.com/en-us/products/part-detail/1050170001?display=pdf",
+      "ambientC": [
+        -30,
+        85
+      ],
+      "status": "vendor catalog limits, not actual board temperature or load"
+    }
+  },
+  "stackup": "4-layer nominal 1.6mm, FR4 prepreg/core generic model Dk 4.2 not thermal conductivity; exact fabricator stack and tolerance unresolved per STACKUP_DRAWING.md",
+  "existingPowerEvidence": "POWER.md scoped screening explicitly excludes nearby heat sources and is not PCB/enclosure thermal model; no qualified standalone bench thermal fixture located",
+  "missingInputs": [
+    "actual benign bench load measurements or source-matched FPGA activity and power",
+    "actual Ethernet operating state and ordinary USB current",
+    "fabricator-specific thermal material properties",
+    "actual bench mounting, ambient, enclosure and airflow",
+    "validated component model and local thermal coupling"
+  ],
+  "thermalGate": "FAIL: no qualified simulation inputs",
+  "simulationRan": false,
+  "canonicalChanges": false
+}

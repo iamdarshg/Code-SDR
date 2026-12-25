@@ -70,7 +70,7 @@ make && make install
 
 Code-SDR is a comprehensive Software Defined Radio system that has evolved from a dsPIC33 microcontroller-based design to a high-performance FPGA architecture with computer-side processing capabilities.
 
-### 🏗️ Architecture Components
+### 🏗️ Architecture Components (historical V1 claims, not V2 qualification)
 
 | Component | Status | Technology | Purpose |
 |-----------|--------|------------|---------|
